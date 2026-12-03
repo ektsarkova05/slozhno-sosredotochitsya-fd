@@ -274,11 +274,15 @@
   }
 
   .content-section_type_distractions {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .content-section_type_distractions .content-section__title {
-    max-inline-size: 33%;
+    grid-column: 1;
+  }
+
+  .content-section_type_distractions .content-section__cards {
+    grid-column: 1 / -1;
   }
 
   .gallery {
