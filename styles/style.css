@@ -48,6 +48,9 @@
 .header {
   display: grid;
   grid-template-rows: 1fr min-content 1fr;
+  background-image: var(--background-image, url('../images/cover-image-dark.png'));
+  background-position: center;
+  background-size: cover;
 }
 
 .header__theme-menu {
@@ -134,6 +137,7 @@
   display: grid;
   gap: 50px;
   padding: 40px 10px;
+  background-color: var(--page-background, #000028);
 }
 
 .content-section {
@@ -211,6 +215,7 @@
 .footer {
   display: grid;
   place-items: center;
+  background-color: var(--page-background, #000028);
 }
 
 .footer__title {
@@ -268,19 +273,23 @@
     grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
   }
 
+  .content-section_type_distractions {
+    grid-template-columns: 1fr;
+  }
+
   .gallery {
     gap: 20px;
   }
 
   .gallery__images {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    grid-template-rows: repeat(3, minmax(0, 1fr));
+    grid-template-rows: 0.825fr 1fr 1.375fr;
     grid-template-areas:
       'sunset sunset ice-cream'
       'tape books ice-cream'
       'tape street street';
     gap: 20px;
-    aspect-ratio: 1.16;
+    aspect-ratio: 0.94;
   }
 
   .gallery__image {
@@ -318,10 +327,6 @@
   .header__theme-menu-list {
     grid-auto-flow: column;
     gap: 10px;
-  }
-
-  .content-section_type_distractions {
-    grid-template-columns: 1fr;
   }
 
   .content-section_type_distractions .content-section__title {
