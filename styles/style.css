@@ -277,6 +277,10 @@
     grid-template-columns: 1fr;
   }
 
+  .content-section_type_distractions .content-section__title {
+    max-inline-size: 33%;
+  }
+
   .gallery {
     gap: 20px;
   }
@@ -327,10 +331,6 @@
   .header__theme-menu-list {
     grid-auto-flow: column;
     gap: 10px;
-  }
-
-  .content-section_type_distractions .content-section__title {
-    max-inline-size: 33%;
   }
 
   .content-section_type_distractions .content-section__cards {
