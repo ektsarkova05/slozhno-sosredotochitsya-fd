@@ -1,7 +1,7 @@
 :root.theme-light {
   color-scheme: light;
   --page-background: #fff1f7;
-  --background-image: url('../images/cover-image-light.png');
+  --background-image: url(../images/cover-image-light.png);
   --text-color: #353430;
   --accent-color: #ff8dcb;
   --title-color: #ffc2e6;
@@ -17,7 +17,7 @@
 @media (prefers-color-scheme: light) {
   :root {
     --page-background: #fff1f7;
-    --background-image: url('../images/cover-image-light.png');
+    --background-image: url(../images/cover-image-light.png);
     --text-color: #353430;
     --accent-color: #ff8dcb;
     --title-color: #ffc2e6;
